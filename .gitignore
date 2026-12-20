@@ -1,0 +1,12 @@
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.dcm
+*.dicom
+*.pem
+*.key
+*.pfx
+.env
+__pycache__/
+Daten/

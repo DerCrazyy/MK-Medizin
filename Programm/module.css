@@ -1,0 +1,43 @@
+#signature{z-index:30}
+.task,.trend,.bar,.panes{display:grid;gap:12px;align-items:center}
+.task{grid-template-columns:1fr 1.25fr 2fr auto;padding:15px 4px;border-bottom:1px solid #dfe6ee;overflow-wrap:anywhere}
+.trend{margin-top:10px;grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
+.trend b{font-size:17px}
+input[type=color]{height:38px;padding:4px}
+#day{width:165px}
+#team{max-width:100%}
+#fileList,.pre,dialog,.line,.sheetgrid>div{overflow-wrap:anywhere;min-width:0}
+.picker{border:1px dashed #85a9ca;background:#f4f9fe;padding:16px;margin-top:12px}
+.picker input{background:white}
+dialog:has(#fileList){width:min(900px,95vw);max-width:95vw}
+dialog.viewer{width:min(1450px,97vw);max-width:97vw;max-height:97vh;padding:14px 20px}
+dialog.viewer iframe,.photo{width:100%;height:72vh;border:0;overflow:auto;background:#091320}
+.photo img{width:100%;display:block}
+.panes{grid-template-columns:1fr 1fr;gap:4px;background:#d3dfea;margin-top:10px}
+.panes section{min-width:0;background:#0a1322;color:#fff;overflow:hidden}
+.panes label,.panes b,.panes output{color:#d8eafc;font-size:12px}
+.panes section[hidden]{display:none}
+.panes .big,.one section{grid-column:1/-1}
+.port{display:flex;align-items:center;justify-content:center;overflow:hidden;background:#03070c}
+.panes canvas{height:clamp(170px,26vh,480px);flex:none;cursor:grab;touch-action:none}
+.big canvas,.one canvas{height:60vh}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:5px 12px;gap:16px}
+.bar label{display:flex;align-items:center;gap:8px;flex:1}
+.bar input{min-width:0;padding:0;height:20px;accent-color:#2786d3}
+.bar button{font-size:12px;min-height:26px;padding:4px 10px}
+.panes .bar button{background:#193353;color:white;border:1px solid #344d6a}
+aside{max-height:calc(100vh - 40px);overflow:auto}
+dialog::after{content:"Powered by M&K Industries   ·   © 2026 M&K Industries";display:block;text-align:right;font-size:11px;color:#516982;margin-top:12px}
+@media(max-width:850px){.task,.panes{grid-template-columns:1fr}.bar{flex-wrap:wrap}}
+
+.bar label{white-space:nowrap;overflow-wrap:normal;min-width:0}
+.bar input[type=range]{width:0;flex:1}
+#image .bar{flex-wrap:wrap}
+#image .bar label{min-width:145px}
+#image .bar b{white-space:nowrap}
+#image .bar output{white-space:nowrap}
+
+.labRow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) auto;gap:6px;align-items:end;margin:10px 0}
+.labRow input,.labRow select{width:100%;min-width:0}
+@media(max-width:700px){.labRow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
